@@ -1,0 +1,55 @@
+2025-10-12T20:57:14.421Z DEBUG [voice] Fix for Code:E_CONN (error_ts:2025-10-12T20:56:49.421Z) - Check network interfaces, firewall rules, and cable/links. -- referenced_event:voice-0
+2025-10-12T20:57:22.421Z DEBUG [voice] Fix for Code:400 (error_ts:2025-10-12T20:56:58.421Z) - Check client payload & validation logic; return proper schema errors. -- referenced_event:voice-1
+2025-10-12T20:57:45.421Z DEBUG [voice] Fix for Code:505 (error_ts:2025-10-12T20:57:34.421Z) - Validate HTTP client/server versions; force compatible protocol. -- referenced_event:voice-2
+2025-10-12T20:59:11.421Z DEBUG [voice] Fix for Code:408 (error_ts:2025-10-12T20:58:47.421Z) - Investigate slow upstream calls; increase timeout buffer or retry. -- referenced_event:voice-3
+2025-10-12T20:59:34.421Z DEBUG [voice] Fix for Code:404 (error_ts:2025-10-12T20:59:24.421Z) - Validate routing rules & API endpoint; fix path or add redirect. -- referenced_event:voice-4
+2025-10-12T21:00:22.421Z DEBUG [voice] Fix for Code:403 (error_ts:2025-10-12T21:00:20.421Z) - Check ACLs and permissions for the resource and user role mapping. -- referenced_event:voice-5
+2025-10-12T21:01:28.421Z DEBUG [voice] Fix for Code:404 (error_ts:2025-10-12T21:01:23.421Z) - Validate routing rules & API endpoint; fix path or add redirect. -- referenced_event:voice-6
+2025-10-12T21:02:16.421Z DEBUG [voice] Fix for Code:502 (error_ts:2025-10-12T21:01:53.421Z) - Check gateway/back-end connectivity; failover to backup upstream. -- referenced_event:voice-7
+2025-10-12T21:02:51.421Z DEBUG [voice] Fix for Code:503 (error_ts:2025-10-12T21:02:24.421Z) - Scale service replicas or restart unhealthy pods/instances. -- referenced_event:voice-8
+2025-10-12T21:03:56.421Z DEBUG [voice] Fix for Code:E_DB_TIMEOUT (error_ts:2025-10-12T21:03:39.421Z) - Increase DB pool size or optimize slow queries; restart DB node. -- referenced_event:voice-9
+2025-10-12T21:03:56.421Z DEBUG [voice] Fix for Code:E_DB_TIMEOUT (error_ts:2025-10-12T21:03:45.421Z) - Increase DB pool size or optimize slow queries; restart DB node. -- referenced_event:voice-10
+2025-10-12T21:04:14.421Z DEBUG [voice] Fix for Code:408 (error_ts:2025-10-12T21:04:03.421Z) - Investigate slow upstream calls; increase timeout buffer or retry. -- referenced_event:voice-11
+2025-10-12T21:05:56.421Z DEBUG [voice] Fix for Code:403 (error_ts:2025-10-12T21:05:27.421Z) - Check ACLs and permissions for the resource and user role mapping. -- referenced_event:voice-12
+2025-10-12T21:06:20.421Z DEBUG [voice] Fix for Code:E_CONN (error_ts:2025-10-12T21:06:07.421Z) - Check network interfaces, firewall rules, and cable/links. -- referenced_event:voice-13
+2025-10-12T21:07:13.421Z DEBUG [voice] Fix for Code:E_CONN (error_ts:2025-10-12T21:07:07.421Z) - Check network interfaces, firewall rules, and cable/links. -- referenced_event:voice-14
+2025-10-12T21:07:46.421Z DEBUG [voice] Fix for Code:E_DB_TIMEOUT (error_ts:2025-10-12T21:07:26.421Z) - Increase DB pool size or optimize slow queries; restart DB node. -- referenced_event:voice-15
+2025-10-12T21:08:51.421Z DEBUG [voice] Fix for Code:503 (error_ts:2025-10-12T21:08:36.421Z) - Scale service replicas or restart unhealthy pods/instances. -- referenced_event:voice-16
+2025-10-12T21:09:13.421Z DEBUG [voice] Fix for Code:E_CONN (error_ts:2025-10-12T21:08:50.421Z) - Check network interfaces, firewall rules, and cable/links. -- referenced_event:voice-17
+2025-10-12T21:09:21.421Z DEBUG [voice] Fix for Code:404 (error_ts:2025-10-12T21:09:08.421Z) - Validate routing rules & API endpoint; fix path or add redirect. -- referenced_event:voice-18
+2025-10-12T21:10:03.421Z DEBUG [voice] Fix for Code:403 (error_ts:2025-10-12T21:09:43.421Z) - Check ACLs and permissions for the resource and user role mapping. -- referenced_event:voice-19
+2025-10-12T21:10:14.421Z DEBUG [voice] Fix for Code:401 (error_ts:2025-10-12T21:09:49.421Z) - Verify authentication token flow; refresh tokens or reissue login. -- referenced_event:voice-20
+2025-10-12T21:11:01.421Z DEBUG [voice] Fix for Code:E_DB_TIMEOUT (error_ts:2025-10-12T21:10:42.421Z) - Increase DB pool size or optimize slow queries; restart DB node. -- referenced_event:voice-21
+2025-10-12T21:11:12.421Z DEBUG [voice] Fix for Code:503 (error_ts:2025-10-12T21:11:06.421Z) - Scale service replicas or restart unhealthy pods/instances. -- referenced_event:voice-22
+2025-10-12T21:12:17.421Z DEBUG [voice] Fix for Code:E_CONN (error_ts:2025-10-12T21:11:59.421Z) - Check network interfaces, firewall rules, and cable/links. -- referenced_event:voice-23
+2025-10-12T21:12:26.421Z DEBUG [voice] Fix for Code:401 (error_ts:2025-10-12T21:12:22.421Z) - Verify authentication token flow; refresh tokens or reissue login. -- referenced_event:voice-24
+2025-10-12T21:13:15.421Z DEBUG [voice] Fix for Code:502 (error_ts:2025-10-12T21:13:01.421Z) - Check gateway/back-end connectivity; failover to backup upstream. -- referenced_event:voice-25
+2025-10-12T21:13:13.421Z DEBUG [voice] Fix for Code:500 (error_ts:2025-10-12T21:13:09.421Z) - Inspect application logs & stacktrace; restart service if unrecoverable. -- referenced_event:voice-26
+2025-10-12T21:14:23.421Z DEBUG [voice] Fix for Code:403 (error_ts:2025-10-12T21:14:04.421Z) - Check ACLs and permissions for the resource and user role mapping. -- referenced_event:voice-27
+2025-10-12T21:14:42.421Z DEBUG [voice] Fix for Code:E_CONN (error_ts:2025-10-12T21:14:24.421Z) - Check network interfaces, firewall rules, and cable/links. -- referenced_event:voice-28
+2025-10-12T21:16:15.421Z DEBUG [voice] Fix for Code:408 (error_ts:2025-10-12T21:15:54.421Z) - Investigate slow upstream calls; increase timeout buffer or retry. -- referenced_event:voice-29
+2025-10-12T21:17:33.421Z DEBUG [voice] Fix for Code:505 (error_ts:2025-10-12T21:17:12.421Z) - Validate HTTP client/server versions; force compatible protocol. -- referenced_event:voice-30
+2025-10-12T21:18:26.421Z DEBUG [voice] Fix for Code:E_CONN (error_ts:2025-10-12T21:18:21.421Z) - Check network interfaces, firewall rules, and cable/links. -- referenced_event:voice-31
+2025-10-12T21:19:28.421Z DEBUG [voice] Fix for Code:400 (error_ts:2025-10-12T21:19:20.421Z) - Check client payload & validation logic; return proper schema errors. -- referenced_event:voice-32
+2025-10-12T21:20:50.421Z DEBUG [voice] Fix for Code:500 (error_ts:2025-10-12T21:20:34.421Z) - Inspect application logs & stacktrace; restart service if unrecoverable. -- referenced_event:voice-33
+2025-10-12T21:21:54.421Z DEBUG [voice] Fix for Code:403 (error_ts:2025-10-12T21:21:32.421Z) - Check ACLs and permissions for the resource and user role mapping. -- referenced_event:voice-34
+2025-10-12T21:23:05.421Z DEBUG [voice] Fix for Code:401 (error_ts:2025-10-12T21:22:58.421Z) - Verify authentication token flow; refresh tokens or reissue login. -- referenced_event:voice-35
+2025-10-12T21:23:24.421Z DEBUG [voice] Fix for Code:502 (error_ts:2025-10-12T21:23:22.421Z) - Check gateway/back-end connectivity; failover to backup upstream. -- referenced_event:voice-36
+2025-10-12T21:24:47.421Z DEBUG [voice] Fix for Code:404 (error_ts:2025-10-12T21:24:43.421Z) - Validate routing rules & API endpoint; fix path or add redirect. -- referenced_event:voice-37
+2025-10-12T21:26:15.421Z DEBUG [voice] Fix for Code:E_CONN (error_ts:2025-10-12T21:25:56.421Z) - Check network interfaces, firewall rules, and cable/links. -- referenced_event:voice-38
+2025-10-12T21:26:23.421Z DEBUG [voice] Fix for Code:502 (error_ts:2025-10-12T21:26:14.421Z) - Check gateway/back-end connectivity; failover to backup upstream. -- referenced_event:voice-39
+2025-10-12T21:27:14.421Z DEBUG [voice] Fix for Code:408 (error_ts:2025-10-12T21:27:11.421Z) - Investigate slow upstream calls; increase timeout buffer or retry. -- referenced_event:voice-40
+2025-10-12T21:27:50.421Z DEBUG [voice] Fix for Code:400 (error_ts:2025-10-12T21:27:41.421Z) - Check client payload & validation logic; return proper schema errors. -- referenced_event:voice-41
+2025-10-12T21:28:37.421Z DEBUG [voice] Fix for Code:404 (error_ts:2025-10-12T21:28:14.421Z) - Validate routing rules & API endpoint; fix path or add redirect. -- referenced_event:voice-42
+2025-10-12T21:29:03.421Z DEBUG [voice] Fix for Code:E_DB_TIMEOUT (error_ts:2025-10-12T21:28:37.421Z) - Increase DB pool size or optimize slow queries; restart DB node. -- referenced_event:voice-43
+2025-10-12T21:29:58.421Z DEBUG [voice] Fix for Code:E_DEADLOCK (error_ts:2025-10-12T21:29:46.421Z) - Review transaction isolation and retries; apply query fixes. -- referenced_event:voice-44
+2025-10-12T21:30:27.421Z DEBUG [voice] Fix for Code:400 (error_ts:2025-10-12T21:30:20.421Z) - Check client payload & validation logic; return proper schema errors. -- referenced_event:voice-45
+2025-10-12T21:31:35.421Z DEBUG [voice] Fix for Code:E_CONN (error_ts:2025-10-12T21:31:22.421Z) - Check network interfaces, firewall rules, and cable/links. -- referenced_event:voice-46
+2025-10-12T21:33:13.421Z DEBUG [voice] Fix for Code:E_CONN (error_ts:2025-10-12T21:32:46.421Z) - Check network interfaces, firewall rules, and cable/links. -- referenced_event:voice-47
+2025-10-12T21:33:38.421Z DEBUG [voice] Fix for Code:401 (error_ts:2025-10-12T21:33:13.421Z) - Verify authentication token flow; refresh tokens or reissue login. -- referenced_event:voice-48
+2025-10-12T21:34:46.421Z DEBUG [voice] Fix for Code:E_DB_TIMEOUT (error_ts:2025-10-12T21:34:28.421Z) - Increase DB pool size or optimize slow queries; restart DB node. -- referenced_event:voice-49
+2025-10-12T21:37:47.421Z DEBUG [voice] Routine maintenance log - health ok
+2025-10-12T21:39:02.421Z DEBUG [voice] Routine maintenance log - health ok
+2025-10-12T21:40:32.421Z DEBUG [voice] Routine maintenance log - health ok
+2025-10-12T21:36:50.421Z DEBUG [voice] Routine maintenance log - health ok
+2025-10-12T21:42:53.421Z DEBUG [voice] Routine maintenance log - health ok

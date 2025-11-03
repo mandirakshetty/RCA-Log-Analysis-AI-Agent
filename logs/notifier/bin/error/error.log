@@ -1,0 +1,50 @@
+2025-10-12T20:56:51.421Z ERROR [notifier] Code:500 - Internal Server Error - context: sample_event_0
+2025-10-12T20:57:07.421Z ERROR [notifier] Code:404 - Not Found - context: sample_event_1
+2025-10-12T20:57:28.421Z ERROR [notifier] Code:E_DEADLOCK - Deadlock detected - context: sample_event_2
+2025-10-12T20:58:33.421Z ERROR [notifier] Code:500 - Internal Server Error - context: sample_event_3
+2025-10-12T20:59:46.421Z ERROR [notifier] Code:502 - Bad Gateway - context: sample_event_4
+2025-10-12T21:00:18.421Z ERROR [notifier] Code:503 - Service Unavailable - context: sample_event_5
+2025-10-12T21:00:38.421Z ERROR [notifier] Code:403 - Forbidden - context: sample_event_6
+2025-10-12T21:02:07.421Z ERROR [notifier] Code:E_CONN - Connection Lost - context: sample_event_7
+2025-10-12T21:03:31.421Z ERROR [notifier] Code:500 - Internal Server Error - context: sample_event_8
+2025-10-12T21:03:54.421Z ERROR [notifier] Code:404 - Not Found - context: sample_event_9
+2025-10-12T21:05:05.421Z ERROR [notifier] Code:404 - Not Found - context: sample_event_10
+2025-10-12T21:05:14.421Z ERROR [notifier] Code:503 - Service Unavailable - context: sample_event_11
+2025-10-12T21:06:27.421Z ERROR [notifier] Code:502 - Bad Gateway - context: sample_event_12
+2025-10-12T21:07:23.421Z ERROR [notifier] Code:E_DEADLOCK - Deadlock detected - context: sample_event_13
+2025-10-12T21:07:48.421Z ERROR [notifier] Code:404 - Not Found - context: sample_event_14
+2025-10-12T21:08:31.421Z ERROR [notifier] Code:403 - Forbidden - context: sample_event_15
+2025-10-12T21:09:06.421Z ERROR [notifier] Code:505 - HTTP Version Not Supported - context: sample_event_16
+2025-10-12T21:09:40.421Z ERROR [notifier] Code:408 - Request Timeout - context: sample_event_17
+2025-10-12T21:10:26.421Z ERROR [notifier] Code:505 - HTTP Version Not Supported - context: sample_event_18
+2025-10-12T21:10:58.421Z ERROR [notifier] Code:403 - Forbidden - context: sample_event_19
+2025-10-12T21:11:48.421Z ERROR [notifier] Code:E_CONN - Connection Lost - context: sample_event_20
+2025-10-12T21:11:58.421Z ERROR [notifier] Code:502 - Bad Gateway - context: sample_event_21
+2025-10-12T21:13:00.421Z ERROR [notifier] Code:505 - HTTP Version Not Supported - context: sample_event_22
+2025-10-12T21:14:04.421Z ERROR [notifier] Code:E_DEADLOCK - Deadlock detected - context: sample_event_23
+2025-10-12T21:14:58.421Z ERROR [notifier] Code:403 - Forbidden - context: sample_event_24
+2025-10-12T21:15:06.421Z ERROR [notifier] Code:500 - Internal Server Error - context: sample_event_25
+2025-10-12T21:15:49.421Z ERROR [notifier] Code:E_CONN - Connection Lost - context: sample_event_26
+2025-10-12T21:17:12.421Z ERROR [notifier] Code:408 - Request Timeout - context: sample_event_27
+2025-10-12T21:17:47.421Z ERROR [notifier] Code:408 - Request Timeout - context: sample_event_28
+2025-10-12T21:18:26.421Z ERROR [notifier] Code:400 - Bad Request - context: sample_event_29
+2025-10-12T21:19:36.421Z ERROR [notifier] Code:401 - Unauthorized - context: sample_event_30
+2025-10-12T21:20:49.421Z ERROR [notifier] Code:500 - Internal Server Error - context: sample_event_31
+2025-10-12T21:21:46.421Z ERROR [notifier] Code:500 - Internal Server Error - context: sample_event_32
+2025-10-12T21:22:12.421Z ERROR [notifier] Code:E_DEADLOCK - Deadlock detected - context: sample_event_33
+2025-10-12T21:22:58.421Z ERROR [notifier] Code:500 - Internal Server Error - context: sample_event_34
+2025-10-12T21:23:41.421Z ERROR [notifier] Code:408 - Request Timeout - context: sample_event_35
+2025-10-12T21:24:08.421Z ERROR [notifier] Code:505 - HTTP Version Not Supported - context: sample_event_36
+2025-10-12T21:24:37.421Z ERROR [notifier] Code:502 - Bad Gateway - context: sample_event_37
+2025-10-12T21:25:48.421Z ERROR [notifier] Code:E_DB_TIMEOUT - DB connection timeout - context: sample_event_38
+2025-10-12T21:26:13.421Z ERROR [notifier] Code:403 - Forbidden - context: sample_event_39
+2025-10-12T21:26:20.421Z ERROR [notifier] Code:408 - Request Timeout - context: sample_event_40
+2025-10-12T21:27:25.421Z ERROR [notifier] Code:500 - Internal Server Error - context: sample_event_41
+2025-10-12T21:27:44.421Z ERROR [notifier] Code:404 - Not Found - context: sample_event_42
+2025-10-12T21:28:01.421Z ERROR [notifier] Code:505 - HTTP Version Not Supported - context: sample_event_43
+2025-10-12T21:29:18.421Z ERROR [notifier] Code:500 - Internal Server Error - context: sample_event_44
+2025-10-12T21:29:54.421Z ERROR [notifier] Code:503 - Service Unavailable - context: sample_event_45
+2025-10-12T21:30:05.421Z ERROR [notifier] Code:503 - Service Unavailable - context: sample_event_46
+2025-10-12T21:31:32.421Z ERROR [notifier] Code:E_DB_TIMEOUT - DB connection timeout - context: sample_event_47
+2025-10-12T21:32:23.421Z ERROR [notifier] Code:E_CONN - Connection Lost - context: sample_event_48
+2025-10-12T21:33:48.421Z ERROR [notifier] Code:503 - Service Unavailable - context: sample_event_49

@@ -1,0 +1,50 @@
+2025-10-12T20:57:44.421Z ERROR [trunk] Code:505 - HTTP Version Not Supported - context: sample_event_0
+2025-10-12T20:57:56.421Z ERROR [trunk] Code:503 - Service Unavailable - context: sample_event_1
+2025-10-12T20:58:29.421Z ERROR [trunk] Code:400 - Bad Request - context: sample_event_2
+2025-10-12T20:59:00.421Z ERROR [trunk] Code:408 - Request Timeout - context: sample_event_3
+2025-10-12T21:00:21.421Z ERROR [trunk] Code:505 - HTTP Version Not Supported - context: sample_event_4
+2025-10-12T21:00:51.421Z ERROR [trunk] Code:E_DB_TIMEOUT - DB connection timeout - context: sample_event_5
+2025-10-12T21:02:06.421Z ERROR [trunk] Code:401 - Unauthorized - context: sample_event_6
+2025-10-12T21:03:32.421Z ERROR [trunk] Code:401 - Unauthorized - context: sample_event_7
+2025-10-12T21:04:25.421Z ERROR [trunk] Code:E_DB_TIMEOUT - DB connection timeout - context: sample_event_8
+2025-10-12T21:04:51.421Z ERROR [trunk] Code:500 - Internal Server Error - context: sample_event_9
+2025-10-12T21:05:41.421Z ERROR [trunk] Code:E_CONN - Connection Lost - context: sample_event_10
+2025-10-12T21:06:29.421Z ERROR [trunk] Code:400 - Bad Request - context: sample_event_11
+2025-10-12T21:06:40.421Z ERROR [trunk] Code:E_CONN - Connection Lost - context: sample_event_12
+2025-10-12T21:07:52.421Z ERROR [trunk] Code:503 - Service Unavailable - context: sample_event_13
+2025-10-12T21:08:38.421Z ERROR [trunk] Code:503 - Service Unavailable - context: sample_event_14
+2025-10-12T21:09:52.421Z ERROR [trunk] Code:505 - HTTP Version Not Supported - context: sample_event_15
+2025-10-12T21:10:08.421Z ERROR [trunk] Code:502 - Bad Gateway - context: sample_event_16
+2025-10-12T21:10:58.421Z ERROR [trunk] Code:400 - Bad Request - context: sample_event_17
+2025-10-12T21:12:16.421Z ERROR [trunk] Code:502 - Bad Gateway - context: sample_event_18
+2025-10-12T21:13:15.421Z ERROR [trunk] Code:E_DEADLOCK - Deadlock detected - context: sample_event_19
+2025-10-12T21:14:39.421Z ERROR [trunk] Code:403 - Forbidden - context: sample_event_20
+2025-10-12T21:16:09.421Z ERROR [trunk] Code:505 - HTTP Version Not Supported - context: sample_event_21
+2025-10-12T21:17:31.421Z ERROR [trunk] Code:404 - Not Found - context: sample_event_22
+2025-10-12T21:18:27.421Z ERROR [trunk] Code:408 - Request Timeout - context: sample_event_23
+2025-10-12T21:19:49.421Z ERROR [trunk] Code:E_DB_TIMEOUT - DB connection timeout - context: sample_event_24
+2025-10-12T21:20:11.421Z ERROR [trunk] Code:403 - Forbidden - context: sample_event_25
+2025-10-12T21:21:40.421Z ERROR [trunk] Code:403 - Forbidden - context: sample_event_26
+2025-10-12T21:22:12.421Z ERROR [trunk] Code:E_DEADLOCK - Deadlock detected - context: sample_event_27
+2025-10-12T21:23:07.421Z ERROR [trunk] Code:505 - HTTP Version Not Supported - context: sample_event_28
+2025-10-12T21:23:29.421Z ERROR [trunk] Code:505 - HTTP Version Not Supported - context: sample_event_29
+2025-10-12T21:24:13.421Z ERROR [trunk] Code:502 - Bad Gateway - context: sample_event_30
+2025-10-12T21:25:17.421Z ERROR [trunk] Code:401 - Unauthorized - context: sample_event_31
+2025-10-12T21:26:00.421Z ERROR [trunk] Code:502 - Bad Gateway - context: sample_event_32
+2025-10-12T21:27:04.421Z ERROR [trunk] Code:E_DB_TIMEOUT - DB connection timeout - context: sample_event_33
+2025-10-12T21:28:00.421Z ERROR [trunk] Code:503 - Service Unavailable - context: sample_event_34
+2025-10-12T21:29:16.421Z ERROR [trunk] Code:E_CONN - Connection Lost - context: sample_event_35
+2025-10-12T21:30:37.421Z ERROR [trunk] Code:505 - HTTP Version Not Supported - context: sample_event_36
+2025-10-12T21:32:00.421Z ERROR [trunk] Code:408 - Request Timeout - context: sample_event_37
+2025-10-12T21:32:13.421Z ERROR [trunk] Code:505 - HTTP Version Not Supported - context: sample_event_38
+2025-10-12T21:33:29.421Z ERROR [trunk] Code:502 - Bad Gateway - context: sample_event_39
+2025-10-12T21:33:55.421Z ERROR [trunk] Code:505 - HTTP Version Not Supported - context: sample_event_40
+2025-10-12T21:35:09.421Z ERROR [trunk] Code:401 - Unauthorized - context: sample_event_41
+2025-10-12T21:35:22.421Z ERROR [trunk] Code:500 - Internal Server Error - context: sample_event_42
+2025-10-12T21:35:55.421Z ERROR [trunk] Code:E_DB_TIMEOUT - DB connection timeout - context: sample_event_43
+2025-10-12T21:36:05.421Z ERROR [trunk] Code:505 - HTTP Version Not Supported - context: sample_event_44
+2025-10-12T21:36:22.421Z ERROR [trunk] Code:502 - Bad Gateway - context: sample_event_45
+2025-10-12T21:37:09.421Z ERROR [trunk] Code:408 - Request Timeout - context: sample_event_46
+2025-10-12T21:37:21.421Z ERROR [trunk] Code:E_DEADLOCK - Deadlock detected - context: sample_event_47
+2025-10-12T21:38:44.421Z ERROR [trunk] Code:E_DEADLOCK - Deadlock detected - context: sample_event_48
+2025-10-12T21:39:29.421Z ERROR [trunk] Code:400 - Bad Request - context: sample_event_49

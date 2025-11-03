@@ -1,0 +1,55 @@
+2025-10-12T20:57:05.421Z DEBUG [call_processing] Fix for Code:E_CONN (error_ts:2025-10-12T20:56:56.421Z) - Check network interfaces, firewall rules, and cable/links. -- referenced_event:call_processing-0
+2025-10-12T20:58:08.421Z DEBUG [call_processing] Fix for Code:404 (error_ts:2025-10-12T20:58:05.421Z) - Validate routing rules & API endpoint; fix path or add redirect. -- referenced_event:call_processing-1
+2025-10-12T20:59:53.421Z DEBUG [call_processing] Fix for Code:404 (error_ts:2025-10-12T20:59:35.421Z) - Validate routing rules & API endpoint; fix path or add redirect. -- referenced_event:call_processing-2
+2025-10-12T21:00:26.421Z DEBUG [call_processing] Fix for Code:400 (error_ts:2025-10-12T21:00:11.421Z) - Check client payload & validation logic; return proper schema errors. -- referenced_event:call_processing-3
+2025-10-12T21:01:23.421Z DEBUG [call_processing] Fix for Code:E_DB_TIMEOUT (error_ts:2025-10-12T21:01:05.421Z) - Increase DB pool size or optimize slow queries; restart DB node. -- referenced_event:call_processing-4
+2025-10-12T21:02:10.421Z DEBUG [call_processing] Fix for Code:E_CONN (error_ts:2025-10-12T21:01:51.421Z) - Check network interfaces, firewall rules, and cable/links. -- referenced_event:call_processing-5
+2025-10-12T21:02:28.421Z DEBUG [call_processing] Fix for Code:505 (error_ts:2025-10-12T21:01:58.421Z) - Validate HTTP client/server versions; force compatible protocol. -- referenced_event:call_processing-6
+2025-10-12T21:03:36.421Z DEBUG [call_processing] Fix for Code:503 (error_ts:2025-10-12T21:03:19.421Z) - Scale service replicas or restart unhealthy pods/instances. -- referenced_event:call_processing-7
+2025-10-12T21:04:51.421Z DEBUG [call_processing] Fix for Code:505 (error_ts:2025-10-12T21:04:43.421Z) - Validate HTTP client/server versions; force compatible protocol. -- referenced_event:call_processing-8
+2025-10-12T21:05:21.421Z DEBUG [call_processing] Fix for Code:400 (error_ts:2025-10-12T21:05:08.421Z) - Check client payload & validation logic; return proper schema errors. -- referenced_event:call_processing-9
+2025-10-12T21:06:21.421Z DEBUG [call_processing] Fix for Code:E_DB_TIMEOUT (error_ts:2025-10-12T21:05:51.421Z) - Increase DB pool size or optimize slow queries; restart DB node. -- referenced_event:call_processing-10
+2025-10-12T21:06:30.421Z DEBUG [call_processing] Fix for Code:E_DEADLOCK (error_ts:2025-10-12T21:06:06.421Z) - Review transaction isolation and retries; apply query fixes. -- referenced_event:call_processing-11
+2025-10-12T21:07:37.421Z DEBUG [call_processing] Fix for Code:401 (error_ts:2025-10-12T21:07:21.421Z) - Verify authentication token flow; refresh tokens or reissue login. -- referenced_event:call_processing-12
+2025-10-12T21:09:13.421Z DEBUG [call_processing] Fix for Code:E_CONN (error_ts:2025-10-12T21:08:50.421Z) - Check network interfaces, firewall rules, and cable/links. -- referenced_event:call_processing-13
+2025-10-12T21:10:26.421Z DEBUG [call_processing] Fix for Code:400 (error_ts:2025-10-12T21:10:10.421Z) - Check client payload & validation logic; return proper schema errors. -- referenced_event:call_processing-14
+2025-10-12T21:11:40.421Z DEBUG [call_processing] Fix for Code:502 (error_ts:2025-10-12T21:11:25.421Z) - Check gateway/back-end connectivity; failover to backup upstream. -- referenced_event:call_processing-15
+2025-10-12T21:12:15.421Z DEBUG [call_processing] Fix for Code:E_DB_TIMEOUT (error_ts:2025-10-12T21:11:52.421Z) - Increase DB pool size or optimize slow queries; restart DB node. -- referenced_event:call_processing-16
+2025-10-12T21:12:32.421Z DEBUG [call_processing] Fix for Code:400 (error_ts:2025-10-12T21:12:16.421Z) - Check client payload & validation logic; return proper schema errors. -- referenced_event:call_processing-17
+2025-10-12T21:12:40.421Z DEBUG [call_processing] Fix for Code:E_CONN (error_ts:2025-10-12T21:12:24.421Z) - Check network interfaces, firewall rules, and cable/links. -- referenced_event:call_processing-18
+2025-10-12T21:13:32.421Z DEBUG [call_processing] Fix for Code:505 (error_ts:2025-10-12T21:13:30.421Z) - Validate HTTP client/server versions; force compatible protocol. -- referenced_event:call_processing-19
+2025-10-12T21:14:24.421Z DEBUG [call_processing] Fix for Code:E_CONN (error_ts:2025-10-12T21:14:01.421Z) - Check network interfaces, firewall rules, and cable/links. -- referenced_event:call_processing-20
+2025-10-12T21:14:25.421Z DEBUG [call_processing] Fix for Code:E_DB_TIMEOUT (error_ts:2025-10-12T21:14:16.421Z) - Increase DB pool size or optimize slow queries; restart DB node. -- referenced_event:call_processing-21
+2025-10-12T21:14:57.421Z DEBUG [call_processing] Fix for Code:408 (error_ts:2025-10-12T21:14:28.421Z) - Investigate slow upstream calls; increase timeout buffer or retry. -- referenced_event:call_processing-22
+2025-10-12T21:15:41.421Z DEBUG [call_processing] Fix for Code:403 (error_ts:2025-10-12T21:15:21.421Z) - Check ACLs and permissions for the resource and user role mapping. -- referenced_event:call_processing-23
+2025-10-12T21:16:28.421Z DEBUG [call_processing] Fix for Code:E_CONN (error_ts:2025-10-12T21:15:58.421Z) - Check network interfaces, firewall rules, and cable/links. -- referenced_event:call_processing-24
+2025-10-12T21:17:24.421Z DEBUG [call_processing] Fix for Code:505 (error_ts:2025-10-12T21:17:03.421Z) - Validate HTTP client/server versions; force compatible protocol. -- referenced_event:call_processing-25
+2025-10-12T21:17:47.421Z DEBUG [call_processing] Fix for Code:400 (error_ts:2025-10-12T21:17:26.421Z) - Check client payload & validation logic; return proper schema errors. -- referenced_event:call_processing-26
+2025-10-12T21:18:01.421Z DEBUG [call_processing] Fix for Code:E_CONN (error_ts:2025-10-12T21:17:50.421Z) - Check network interfaces, firewall rules, and cable/links. -- referenced_event:call_processing-27
+2025-10-12T21:18:44.421Z DEBUG [call_processing] Fix for Code:408 (error_ts:2025-10-12T21:18:14.421Z) - Investigate slow upstream calls; increase timeout buffer or retry. -- referenced_event:call_processing-28
+2025-10-12T21:19:01.421Z DEBUG [call_processing] Fix for Code:503 (error_ts:2025-10-12T21:18:36.421Z) - Scale service replicas or restart unhealthy pods/instances. -- referenced_event:call_processing-29
+2025-10-12T21:19:22.421Z DEBUG [call_processing] Fix for Code:503 (error_ts:2025-10-12T21:18:58.421Z) - Scale service replicas or restart unhealthy pods/instances. -- referenced_event:call_processing-30
+2025-10-12T21:19:36.421Z DEBUG [call_processing] Fix for Code:408 (error_ts:2025-10-12T21:19:09.421Z) - Investigate slow upstream calls; increase timeout buffer or retry. -- referenced_event:call_processing-31
+2025-10-12T21:20:37.421Z DEBUG [call_processing] Fix for Code:500 (error_ts:2025-10-12T21:20:09.421Z) - Inspect application logs & stacktrace; restart service if unrecoverable. -- referenced_event:call_processing-32
+2025-10-12T21:20:58.421Z DEBUG [call_processing] Fix for Code:505 (error_ts:2025-10-12T21:20:30.421Z) - Validate HTTP client/server versions; force compatible protocol. -- referenced_event:call_processing-33
+2025-10-12T21:22:11.421Z DEBUG [call_processing] Fix for Code:E_DB_TIMEOUT (error_ts:2025-10-12T21:21:54.421Z) - Increase DB pool size or optimize slow queries; restart DB node. -- referenced_event:call_processing-34
+2025-10-12T21:22:40.421Z DEBUG [call_processing] Fix for Code:E_CONN (error_ts:2025-10-12T21:22:36.421Z) - Check network interfaces, firewall rules, and cable/links. -- referenced_event:call_processing-35
+2025-10-12T21:24:25.421Z DEBUG [call_processing] Fix for Code:502 (error_ts:2025-10-12T21:24:03.421Z) - Check gateway/back-end connectivity; failover to backup upstream. -- referenced_event:call_processing-36
+2025-10-12T21:24:27.421Z DEBUG [call_processing] Fix for Code:E_DEADLOCK (error_ts:2025-10-12T21:24:13.421Z) - Review transaction isolation and retries; apply query fixes. -- referenced_event:call_processing-37
+2025-10-12T21:25:21.421Z DEBUG [call_processing] Fix for Code:E_DEADLOCK (error_ts:2025-10-12T21:24:52.421Z) - Review transaction isolation and retries; apply query fixes. -- referenced_event:call_processing-38
+2025-10-12T21:26:02.421Z DEBUG [call_processing] Fix for Code:404 (error_ts:2025-10-12T21:25:54.421Z) - Validate routing rules & API endpoint; fix path or add redirect. -- referenced_event:call_processing-39
+2025-10-12T21:27:37.421Z DEBUG [call_processing] Fix for Code:E_DEADLOCK (error_ts:2025-10-12T21:27:12.421Z) - Review transaction isolation and retries; apply query fixes. -- referenced_event:call_processing-40
+2025-10-12T21:27:44.421Z DEBUG [call_processing] Fix for Code:500 (error_ts:2025-10-12T21:27:28.421Z) - Inspect application logs & stacktrace; restart service if unrecoverable. -- referenced_event:call_processing-41
+2025-10-12T21:27:59.421Z DEBUG [call_processing] Fix for Code:E_DEADLOCK (error_ts:2025-10-12T21:27:47.421Z) - Review transaction isolation and retries; apply query fixes. -- referenced_event:call_processing-42
+2025-10-12T21:29:34.421Z DEBUG [call_processing] Fix for Code:500 (error_ts:2025-10-12T21:29:14.421Z) - Inspect application logs & stacktrace; restart service if unrecoverable. -- referenced_event:call_processing-43
+2025-10-12T21:30:59.421Z DEBUG [call_processing] Fix for Code:E_CONN (error_ts:2025-10-12T21:30:29.421Z) - Check network interfaces, firewall rules, and cable/links. -- referenced_event:call_processing-44
+2025-10-12T21:32:00.421Z DEBUG [call_processing] Fix for Code:E_DEADLOCK (error_ts:2025-10-12T21:31:47.421Z) - Review transaction isolation and retries; apply query fixes. -- referenced_event:call_processing-45
+2025-10-12T21:33:05.421Z DEBUG [call_processing] Fix for Code:E_DEADLOCK (error_ts:2025-10-12T21:32:41.421Z) - Review transaction isolation and retries; apply query fixes. -- referenced_event:call_processing-46
+2025-10-12T21:33:58.421Z DEBUG [call_processing] Fix for Code:404 (error_ts:2025-10-12T21:33:30.421Z) - Validate routing rules & API endpoint; fix path or add redirect. -- referenced_event:call_processing-47
+2025-10-12T21:34:03.421Z DEBUG [call_processing] Fix for Code:404 (error_ts:2025-10-12T21:33:48.421Z) - Validate routing rules & API endpoint; fix path or add redirect. -- referenced_event:call_processing-48
+2025-10-12T21:34:25.421Z DEBUG [call_processing] Fix for Code:403 (error_ts:2025-10-12T21:34:02.421Z) - Check ACLs and permissions for the resource and user role mapping. -- referenced_event:call_processing-49
+2025-10-12T21:43:43.421Z DEBUG [call_processing] Routine maintenance log - health ok
+2025-10-12T21:38:40.421Z DEBUG [call_processing] Routine maintenance log - health ok
+2025-10-12T21:36:29.421Z DEBUG [call_processing] Routine maintenance log - health ok
+2025-10-12T21:35:12.421Z DEBUG [call_processing] Routine maintenance log - health ok
+2025-10-12T21:36:21.421Z DEBUG [call_processing] Routine maintenance log - health ok
